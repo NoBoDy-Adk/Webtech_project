@@ -1,0 +1,10 @@
+npm create vite@latest
+
+frontend
+
+react
+javascript
+
+then proceed with the coding....
+
+
